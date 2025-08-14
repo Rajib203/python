@@ -1,0 +1,2 @@
+import rabiya
+rabiya.welcome()
